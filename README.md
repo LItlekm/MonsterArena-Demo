@@ -1,8 +1,17 @@
-# 魔物竞技场 · 星冠巡回赛 0.9.1
+# 魔物竞技场 · 星冠巡回赛 0.9.2
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 从一只小魔物出发，用三颗心闯过三座地区竞技场，拿齐徽章再去星冠城争夺总冠军。
+
+## 0.9.2 · 自选开局搭档
+
+- 17 种可培养魔物都能陪你开局。点头像可看技能、职业、属性和祝福生效后的数值。金角大王仍然只在敌方登场。
+- 想试试手气就点「随机」。每只机会相同，抽到后可再抽或改选。换祝福、调难度都会保留当前搭档。已有进度时，确认「重新开始」才会覆盖。
+- 荣誉册补齐了另外 14 只搭档的冠军奖杯。原有奖杯继续保留，「三面星旗」仍需分别用泡泡王、炭火龙和白刃喵开局夺冠。
+- 首战对手池、难度和战斗规则沿用上版，原存档与历史战绩可继续使用。
+
+[下载 0.9.2](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.9.2)
 
 ## 0.9.1 · 双方战斗数据同屏对比
 

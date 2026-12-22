@@ -1,8 +1,17 @@
-# 魔物竞技场 · 星冠巡回赛 0.10.0
+# 魔物竞技场 · 星冠巡回赛 0.10.1
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 从一只小魔物出发，用三颗心闯过三座地区竞技场，拿齐徽章再去星冠城争夺总冠军。
+
+## 0.10.1 · 把手机横过来玩
+
+- **横屏开战**　竖屏时点首页的「横屏」，游戏中也可点四角展开图标。已横屏时点「全屏」可尝试收起浏览器工具栏。如果手机没有自动转向，请先关闭竖排锁定，再把手机转横。
+- **边看阵容边操作**　横屏会按可用高度重新安排战场、详情和集市，方便一边看对手一边调整站位。仍可竖屏游玩。
+- **iPhone**　用 Safari 打开[游戏](https://litlekm.github.io/MonsterArena-Demo/)，点「分享」→「添加到主屏幕」，若有「作为网页 App 打开」请开启。此后从图标启动，转横手机即可避开浏览器地址栏。[Apple 操作说明](https://support.apple.com/zh-cn/guide/iphone/iphea86e5236/ios)
+- **继续旧局**　网页、主屏幕图标和下载文件可能各自保存进度。若新入口看不到原来的对局，请回到上次使用的入口。
+
+[下载 0.10.1](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.10.1)
 
 ## 0.10.0 · 看清集火，备战决赛
 

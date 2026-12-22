@@ -1,8 +1,17 @@
-# 魔物竞技场 · 星冠巡回赛 0.10.3
+# 魔物竞技场 · 星冠巡回赛 0.10.4
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 从一只小魔物出发，用三颗心闯过三座地区竞技场，拿齐徽章再去星冠城争夺总冠军。
+
+## 0.10.4 · 进阶难度，敌军补强
+
+- **大师**　前七战保持原样。从第八战起，部分队员升一级，中后段的队伍更齐整。
+- **宗师与传说**　宗师从第十八战、传说从第十七战开始加强后排。部分精英、地区首领和决赛王庭补上治疗、护盾或追击特性。战前可查看对手等级和特性。
+- **轻松与标准保持原样**　各难度沿用原有队长加成、助威幅度和攻血系数。敌人取决于赛程与路线，不会针对你的阵容临时换队。
+- **可以继续旧局**　已经开始的战斗按原规则结算，从下一场起采用新规则。历史战报仍按当时的规则回放。
+
+[下载 0.10.4](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.10.4)
 
 ## 0.10.3 · 手机集市，边选边看
 

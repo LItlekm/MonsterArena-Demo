@@ -1,8 +1,16 @@
-# 魔物竞技场 · 星冠巡回赛 0.10.2
+# 魔物竞技场 · 星冠巡回赛 0.10.3
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 从一只小魔物出发，用三颗心闯过三座地区竞技场，拿齐徽章再去星冠城争夺总冠军。
+
+## 0.10.3 · 手机集市，边选边看
+
+- **横屏对照选货**　左边看货架，右边看整备预览。点选商品后货架仍在，可直接换一件比较。竖屏时货架在上，预览在下。
+- **需要时再看阵容**　手机集市默认收起阵容栏。点顶部的「阵容·羁绊」（小屏显示「羁绊」）查看队员和搭配，点「收起」继续选货。打开和收起面板都会保留当前选择。
+- 原来的存档可以接着玩，电脑布局和战斗规则保持不变。
+
+[下载 0.10.3](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.10.3)
 
 ## 0.10.2 · 双线进化动起来了
 

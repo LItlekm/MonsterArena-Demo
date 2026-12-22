@@ -1,8 +1,16 @@
-# 魔物竞技场 · 星冠巡回赛 0.10.1
+# 魔物竞技场 · 星冠巡回赛 0.10.2
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 从一只小魔物出发，用三颗心闯过三座地区竞技场，拿齐徽章再去星冠城争夺总冠军。
+
+## 0.10.2 · 双线进化动起来了
+
+- **泡泡王分队出击**　烈日路线连射爆米花，月泉路线用泡罩保护队友。进化后分裂的小体也会换装，强化与分身旗带来的额外小体有自己的标记。
+- **白刃喵出刀**　从贴身回斩到鱼刀连切、纸鹤出击，两条进化路线各有一套动作。战斗和回放都能看到，集市、队列与图鉴同步更新造型。
+- **只加载出场的形态**　网页版按出场阵容取用动画，同形态和分体共用资源。旧存档可以继续，离线版仍可直接打开单个 HTML。
+
+[下载 0.10.2](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.10.2)
 
 ## 0.10.1 · 把手机横过来玩
 

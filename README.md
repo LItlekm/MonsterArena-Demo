@@ -1,8 +1,12 @@
-# 魔物竞技场 · 星冠巡回赛 0.9.3
+# 魔物竞技场 · 星冠巡回赛 0.9.4
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 从一只小魔物出发，用三颗心闯过三座地区竞技场，拿齐徽章再去星冠城争夺总冠军。
+
+## 0.9.4 · 恢复个人贡献条的镜像显示
+
+实时统计、赛后战报和历史回放恢复 0.9.2 的显示方式。双方的个人贡献条从中间向外增长，我方向左，对手向右。总占比、共用刻度、战斗规则与存档保持不变。
 
 ## 0.9.3 · 个人贡献条方向统一
 

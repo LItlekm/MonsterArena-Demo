@@ -1,8 +1,17 @@
-# 魔物竞技场 · 星冠巡回赛 0.10.4
+# 魔物竞技场 · 星冠巡回赛 0.10.5
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 从一只小魔物出发，用三颗心闯过三座地区竞技场，拿齐徽章再去星冠城争夺总冠军。
+
+## 0.10.5 · 炭火龙的两条进化路线
+
+- **抱炭出发**　炭火龙抱着炭球蹦跳，第三次攻击会打个火焰喷嚏。集市、队列和图鉴也换上了新造型。
+- **烈日路线**　煤球炮手压低炮身，向前贯穿。双管火山龙靠前爪蹬地，抬起车身，两座火山口先后喷发。
+- **月泉路线**　风筝云龙更名为乌云龙，踩水小跑，偶尔抬爪挡雨。雷雨君挥爪时云披风翻卷，落雷沿目标跳跃。
+- 网页版只加载本场用到的动作图集，同形态共用资源。原有存档、战斗规则和历史回放继续可用。
+
+[下载 0.10.5](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.10.5)
 
 ## 0.10.4 · 进阶难度，敌军补强
 

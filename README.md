@@ -1,8 +1,16 @@
-# 魔物竞技场 · 星冠巡回赛 0.10.6
+# 魔物竞技场 · 星冠巡回赛 0.10.7
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 从一只小魔物出发，用三颗心闯过三座地区竞技场，拿齐徽章再去星冠城争夺总冠军。
+
+## 0.10.7 · 泡泡王与白刃喵的进化体型
+
+- 泡泡王的爆米花号与鲸潜舰长在战场上更大，分裂后的小体保留原有大小。
+- 白刃喵两条路线逐阶长大，鱼刀、围巾和纸鹤坐骑的动作更清楚。
+- 护盾和攻击特效随体型调整。存档、战斗规则与历史回放继续沿用。
+
+[下载 0.10.7](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.10.7)
 
 ## 0.10.6 · 炭火龙的二阶体型
 

@@ -1,8 +1,17 @@
-# 魔物竞技场 · 星冠巡回赛 0.10.7
+# 魔物竞技场 · 星冠巡回赛 0.10.8
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 从一只小魔物出发，用三颗心闯过三座地区竞技场，拿齐徽章再去星冠城争夺总冠军。
+
+## 0.10.8 · 集市与王庭的新声音
+
+- 集市换上轻快的木琴与管乐，王庭总决赛响起号角与战鼓。普通战和地区首领保留原曲。
+- 泡泡王分裂、白刃喵出刀、炭火龙喷火和砰砰鬼殉爆都有专属音效。实战与回放使用相同的招式声音。
+- 点右上角的音符，可以直接试听两首配乐和四只魔物的招式，也可以分开调节音乐和音效。
+- 保留原有的存档、战斗规则、难度和声音偏好。
+
+[下载 0.10.8](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.10.8)
 
 ## 0.10.7 · 泡泡王与白刃喵的进化体型
 

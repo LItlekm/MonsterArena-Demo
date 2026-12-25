@@ -1,8 +1,17 @@
-# 魔物竞技场 · 星冠巡回赛 0.12.0
+# 魔物竞技场 · 星冠巡回赛 0.13.0
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 从一只小魔物出发，用三颗心闯过三座地区竞技场，拿齐徽章再去星冠城争夺总冠军。
+
+## 0.13.0 · 地区挑战 · 青草镇
+
+- 正式游戏首页新增「地区挑战」。首个地区青草镇含七只当地魔物，提供泡泡王分裂、白刃喵回斩和炭火龙毒火三条教学试炼，每条六场，入门、进阶、精通逐步解锁。
+- 通过本地商店招募、继承和修炼，调整战术与布阵；实战后查看真实触发、有效伤害及针对性反馈。末战可以先独立判断，再按需展开提示。
+- 任一入门试炼通关即解锁地区七只魔物；潮歌港、熔炉峡及冠军之路暂为规划节点，未来继续制作。
+- 当前地区挑战使用独立进度，原星冠巡回赛、训练场和历史战绩都保留；在开发阶段并行体验不同玩法。
+
+[下载 0.13.0](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.13.0)
 
 ## 0.12.0 · 训练场 V2 与历史阵容
 

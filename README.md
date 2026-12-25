@@ -1,8 +1,17 @@
-# 魔物竞技场 · 星冠巡回赛 0.11.0
+# 魔物竞技场 · 星冠巡回赛 0.12.0
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 从一只小魔物出发，用三颗心闯过三座地区竞技场，拿齐徽章再去星冠城争夺总冠军。
+
+## 0.12.0 · 训练场 V2 与历史阵容
+
+- 训练场支持双方或单队一键调整已继承特性到Ⅰ阶或Ⅱ阶，切换官方预设可保留Ⅱ阶。
+- 当前两队可批量模拟，九套官方试验阵容支持交叉矩阵；同种子交换左右，查看胜负、平均贡献及事件统计，导出 CSV 或 JSON，指定任意场次重新回放。
+- 从本机历史战绩载入任意一局的最后一战或任意中间战斗，同时复制双方真实阵容、等级、继承、站位与种子；战绩详情和回放也可直接载入，包括金角大王和历史敌方特殊配置。
+- 训练场采用公平规则，不修改正式巡回赛存档、战绩或上报；原巡回赛流程、数值及历史回放规则不变。
+
+[下载 0.12.0](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.12.0)
 
 ## 0.11.0 · 训练场 V1
 

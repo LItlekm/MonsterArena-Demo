@@ -1,8 +1,17 @@
-# 魔物竞技场 · 星冠巡回赛 0.14.5
+# 魔物竞技场 · 星冠巡回赛 0.14.6
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 挑一个地区，从一只魔物出发。招募同伴、吞噬特性、布阵迎敌，在三个地区各赢一局，向星冠城的王座发起挑战。
+
+## 0.14.6 · 鼓点与莲花
+
+- 在青草镇选伞伞菇或苔背龟开局，就能看到两族共十个形态的新动作。
+- 伞伞菇托起叶杯弹出水珠。烈日一阶擂鼓助阵，二阶双槌合击。月泉一阶接水撑伞，二阶五铃齐响，为全队撑起护盾。甘霖和进化技各自跟随实际受益的队友。
+- 苔背龟收叶顶撞，烈日终阶张开大口，月泉终阶托起莲花，为受伤队友送去治疗。
+- 沿用原有战斗规则、难度与存档。
+
+[下载 0.14.6](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.14.6)
 
 ## 0.14.5 · 追猎星轨
 

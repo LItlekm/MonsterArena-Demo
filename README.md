@@ -1,8 +1,16 @@
-# 魔物竞技场 · 星冠巡回赛 0.14.4
+# 魔物竞技场 · 星冠巡回赛 0.14.5
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 挑一个地区，从一只魔物出发。招募同伴、吞噬特性、布阵迎敌，在三个地区各赢一局，向星冠城的王座发起挑战。
+
+## 0.14.5 · 追猎星轨
+
+- 星瞳猫头鹰的五个形态都能在战场上收爪起飞、落地、蓄力和出手。潮歌港可以直接选它开局。
+- 烈日一阶用翼尖甩出短羽，二阶拉开金边弓翼，一支长羽穿过前排。月泉一阶用观星镜，二阶送出双星。血条边的青色双箭头表示提前出手，紫色表示延后。
+- 赤巾狐或雷跃队友突进后，追猎目标的血条旁会亮起金星。队友继承追猎也能触发。标记随战斗记录出现、转移或结束。
+
+[下载 0.14.5](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.14.5)
 
 ## 0.14.4 · 慢网下的战斗动作
 

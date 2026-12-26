@@ -1,8 +1,17 @@
-# 魔物竞技场 · 星冠巡回赛 0.14.2
+# 魔物竞技场 · 星冠巡回赛 0.14.3
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 挑一个地区，从一只魔物出发。招募同伴、吞噬特性、布阵迎敌，在三个地区各赢一局，向星冠城的王座发起挑战。
+
+## 0.14.3 · 花蜜、怀表与月亮牌
+
+- 花蜜蜂、赤巾狐、夜蝠、砰砰鬼换上新造型，幼体和两条进化路线共 20 个形态都有独立动作。
+- 轰蜜机长一钩接一钩地放蜜，大盗赤尾从表盘取下扇片藏进口袋。夜幕魔术师会把手里的两张月牌飞出去，钟表鬼则握着发条钥匙给自己上弦。
+- 多只魔物同时扑向后排时，站位和血条会适当错开。实战、训练场和历史回放共用这些动作。
+- 战斗数值、进化条件和存档规则保持不变。
+
+[下载 0.14.3](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.14.3)
 
 ## 0.14.2 · 白刃喵的刀与纸鹤
 

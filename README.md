@@ -1,8 +1,16 @@
-# 魔物竞技场 · 星冠巡回赛 0.14.3
+# 魔物竞技场 · 星冠巡回赛 0.14.4
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 挑一个地区，从一只魔物出发。招募同伴、吞噬特性、布阵迎敌，在三个地区各赢一局，向星冠城的王座发起挑战。
+
+## 0.14.4 · 慢网下的战斗动作
+
+- 网页版在备战时提前加载本场双方的动作，首页选魔物时不会下载整本图鉴的动画。
+- 网速慢时，先用立绘开战。图集加载完成后，魔物会接着当前进度行动。暂停期间画面保持不动。
+- 快进、切换战斗和查看历史回放时，上一场的加载不会打断当前画面。战斗数值、规则和存档保持不变。
+
+[下载 0.14.4](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.14.4)
 
 ## 0.14.3 · 花蜜、怀表与月亮牌
 

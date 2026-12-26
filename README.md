@@ -1,8 +1,17 @@
-# 魔物竞技场 · 星冠巡回赛 0.14.1
+# 魔物竞技场 · 星冠巡回赛 0.14.2
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 挑一个地区，从一只魔物出发。招募同伴、吞噬特性、布阵迎敌，在三个地区各赢一局，向星冠城的王座发起挑战。
+
+## 0.14.2 · 白刃喵的刀与纸鹤
+
+- 白刃喵一家五种形态换上了重绘的爪子和战斗动作。挪一小步时会收住脚，跑起来才大步蹬地。
+- 烈日路线的鱼刀学徒双爪抱紧大鱼，打完二连，鱼眼会转起圈来。刺身大将一手叉腰，另一手握住鱼刀，连出三刀。
+- 月泉路线的纸鹤忍喵一爪撑地，一爪放飞纸鹤。千纸夜行伏低身子俯冲，围巾上的三只纸鹤依次飞出，再回身护主。
+- 本次更新保留原有战斗数值、进化路线和存档规则。
+
+[下载 0.14.2](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.14.2)
 
 ## 0.14.1 · 泡泡王一家
 

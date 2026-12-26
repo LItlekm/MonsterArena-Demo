@@ -1,8 +1,18 @@
-# 魔物竞技场 · 星冠巡回赛 0.14.0
+# 魔物竞技场 · 星冠巡回赛 0.14.1
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 挑一个地区，从一只魔物出发。招募同伴、吞噬特性、布阵迎敌，在三个地区各赢一局，向星冠城的王座发起挑战。
+
+## 0.14.1 · 泡泡王一家
+
+- 泡泡王五种形态换上新造型和战斗动作。来青草镇选泡泡王开局，留意它肚子里的一金一粉两颗小珠子。
+- 烈日路线的焦糖爆米王能从杯口连射三颗玉米。进化成爆米花号后，锅车开动、锅盖弹起，五颗玉米接连出锅。
+- 月泉路线的鱼缸泡泡会送出护盾。进化成鲸潜舰长后，胸鳍护着两名小伙伴，金鱼游出去攻击再回舱。
+- 分裂时，金帽和红钻从各自的位置跳出来。强化分裂、带上分身旗，还能见到绿卷和旗手。分体落定后的大小保持原样。
+- 本次更新只调整画面表现，战斗数值、难度和存档规则保持原样。
+
+[下载 0.14.1](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.14.1)
 
 ## 0.14.0 · 三地远征与冠军之路
 

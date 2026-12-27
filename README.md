@@ -1,8 +1,17 @@
-# 魔物竞技场 · 星冠巡回赛 0.14.6
+# 魔物竞技场 · 星冠巡回赛 0.14.7
 
 [开始游戏](https://litlekm.github.io/MonsterArena-Demo/)　·　[继续 0.4.1 旧存档](https://litlekm.github.io/MonsterArena-Demo/v0.4.1/)　·　[继续 0.3](https://litlekm.github.io/MonsterArena-Demo/v0.3/)　·　[下载离线版](https://github.com/LItlekm/MonsterArena-Demo/releases/latest)
 
 挑一个地区，从一只魔物出发。招募同伴、吞噬特性、布阵迎敌，在三个地区各赢一局，向星冠城的王座发起挑战。
+
+## 0.14.7 · 暴雪与王锤
+
+- 六族共 30 个形态加入战斗动画。现在有 16 族、80 个形态拥有独立动作。
+- 潮歌港可以选择冰帽企鹅或雷跳蛙开局。企鹅的烈日末阶破开雪团，向最多三名敌人齐射。月泉末阶展开双翼，为同伴送去冰盾。雷跳蛙的雷跃和水月能在同一拍落到不同对手身上。
+- 青草镇的棉花绵羊会织云护阵，熔炉峡的绯红伯爵与紫尾蝎分别用花瓣和晶刺出手。王庭的金角大王也换上了新动作，王锤落地时震波从锤头扩散。
+- 拉开大型魔物单挑时的画面间距，方便看清双方。保留原有魔物名称、战斗数值和存档，网页版继续按需加载动画。
+
+[下载 0.14.7](https://github.com/LItlekm/MonsterArena-Demo/releases/tag/v0.14.7)
 
 ## 0.14.6 · 鼓点与莲花
 
